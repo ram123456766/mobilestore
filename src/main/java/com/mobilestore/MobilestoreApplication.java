@@ -12,6 +12,7 @@ MobilestoreApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(MobilestoreApplication.class, args);
+		System.out.println("Mobile Store Application is running...");
 	}
 
 }
